@@ -1,20 +1,24 @@
 # Notes
 
-- Add boolean operation module based on network editor. It's also good for clipping side-branches and capping. 
+## Todo
+- Add boolean operation module (based on network editor). It's also good for clipping side-branches and capping. 
 - Add script for editing label maps
+- Write vmtk-cfd input file generator
+- Level set segmentation: intermediate save option
 
+## Fixes
+- Fix quadratic projection for meshes with boundary layers (for every wedge in the boundary layer, apply same (or reduced) shift of mid-side nodes))
+- Surface remeshing: avoid skrewy collapse for coarse meshes on small tubes
+- Adapt flow extensions to flipped normals
+- Level sets: undo chance after merging (in general: undo should be added to level sets, clipping, ...)
+
+## Jots
 - Similarly to the BROWSER option, insert the QUERY option (could be useful in cases like vmtkimageviewer -ifile foo.vti - -pipe vmtkmarchingcubes -l QUERY - -pipe vmtksurfaceviewer)
 - Level set initialization: limit to interactive box (either just for isosurface or for all)
-- Level set segmentation: intermediate save option
-- Fix quadratic projection for meshes with boundary layers (for every wedge in the boundary layer, apply same (or reduced) shift of mid-side nodes))
 - Write triangle reorientation class based on consistently oriented normals
-- Surface remeshing: avoid skrewy collapse for coarse meshes on small tubes
-- Write vmtk-cfd input file generator
-- Adapt flow extensions to flipped normals
-- Add capping based on vtkWeightedTransformFilter?
+- Add capping based on vtkWeightedTransformFilter
 - Add script based on vtkImplicitModeller
 - Manual segmentation using: seeds -> RBF -> level set seeking minima of RBF.
-- Level sets: undo chance after merging (in general: undo should be added to level sets, clipping, ...)
 - Implement vmtkcenterlineselector
 
 # Structural improvements
