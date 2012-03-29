@@ -1,4 +1,4 @@
-# Jots
+# Notes
 
 - Add boolean operation module based on network editor. It's also good for clipping side-branches and capping. 
 - Similarly to the BROWSER option, insert the QUERY option (could be useful in cases like vmtkimageviewer -ifile foo.vti - -pipe vmtkmarchingcubes -l QUERY - -pipe vmtksurfaceviewer)
