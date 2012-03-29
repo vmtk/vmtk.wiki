@@ -1,6 +1,8 @@
 # Notes
 
 - Add boolean operation module based on network editor. It's also good for clipping side-branches and capping. 
+- Add script for editing label maps
+
 - Similarly to the BROWSER option, insert the QUERY option (could be useful in cases like vmtkimageviewer -ifile foo.vti - -pipe vmtkmarchingcubes -l QUERY - -pipe vmtksurfaceviewer)
 - Level set initialization: limit to interactive box (either just for isosurface or for all)
 - Level set segmentation: intermediate save option
