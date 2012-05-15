@@ -5,6 +5,7 @@
 - Add script for editing label maps
 - Write vmtk-cfd input file generator
 - Level set segmentation: intermediate save option
+- vmtksurfaceclipper: add possibility to force box orientation along XYZ (for Lattice-Boltzmann simulations)
 
 ## Fixes
 - Fix quadratic projection for meshes with boundary layers (for every wedge in the boundary layer, apply same (or reduced) shift of mid-side nodes))
