@@ -6,7 +6,7 @@
 - Write vmtk-cfd input file generator.
 - Level set segmentation: intermediate save option. Allow a binding (with Ctrl+q?) along the script.
 - vmtksurfaceclipper: add possibility to force box orientation along XYZ (for Lattice-Boltzmann simulations).
-- Compile against ITK4 (and remove dependency of vmtk ITK classes on vtkVTKTIK). This will solve the git protocol issue with SuperBuild.
+- Compile against ITK4 (and remove dependency of vmtk ITK classes on vtkVTKTIK). This will solve the git protocol issue with SuperBuild (IN PROGRESS).
 - Remove q/e binding (and similar bindings) upon input text interaction.
 
 ## Fixes
