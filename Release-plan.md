@@ -1,3 +1,8 @@
+## Release 1.1.0
+
+- move away from vtkITK for Segmentation filters
+- switch to ITK4
+
 ## Release 1.0.1 - released on May 24, 2012
 
 - fix for rendering issue with vmtkcenterlines -seedselector openprofiles (DONE)
