@@ -1,4 +1,4 @@
-## Release 1.0.1
+## Release 1.0.1 - released on May 24, 2012
 
 - fix for rendering issue with vmtkcenterlines -seedselector openprofiles (DONE)
 - fix text input in render window (- . and keypad) (DONE)
