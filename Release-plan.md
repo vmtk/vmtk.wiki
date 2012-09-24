@@ -2,6 +2,7 @@
 
 - move away from vtkITK for Segmentation filters
 - switch to ITK4
+- fix Topology -1 array at endpoints in vmtknetworkextraction
 
 ## Release 1.0.1 - released on May 24, 2012
 
