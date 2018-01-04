@@ -1,3 +1,11 @@
+## Release 1.4.0
+
+- packaging / distribution via anaconda (WIP)
+- Numpy support module (WIP)
+- Documentation update 
+- Build System Modernization (WIP)
+- Compatibility with C++ 14/17 standards (WIP)
+
 ## Release 1.1.0
 
 - move away from vtkITK for Segmentation filters
