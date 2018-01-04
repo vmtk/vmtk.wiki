@@ -1,5 +1,5 @@
 Welcome to the vmtk wiki!
 
 - [[Release plan]]
-- [[Notes]]
+- [[Feature Requests]]
 - [[Build System]]
