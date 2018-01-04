@@ -1,3 +1,12 @@
+# Feature Requests
+From the community poll [here](https://groups.google.com/forum/#!topic/vmtk-users/Py0Rve71-8c)
+- "Thanks for asking. As a maintainer of SlicerVMTK extension, my main difficulty is understanding what each vtkvmtk class does and what is the role and effect of parameters. It would be great to have the usual VTK-style (doxygen) documentation in header files: at least 1-2 sentence description for each class and a few words explaining each parameter." - Andras Lasso
+- "Something I believe might exist but haven’t seen an example of is going from a 3d model to a 1d or zero d representation. Can something like archtk/pyns be used on output from vmtk." - Kurt Sansom
+- "It would vastly expand the application range of VMTK if it can be embedded into GUI making libraries like PyQt or Tk, just like VTK. These libraries have vtk renderer windows directly embedded inside, but doing something similar for vmtk is extremely time consuming. Any development plans for this?" - Mi
+- "I would really like to see more options to record operations or make them so the manual interactions can be reproduced." - Kurt Sansom
+- "a tool to clip vessels interactively by moving a cut-plane (or better cut-cylinder) along centerlines"
+- "a mesh-doctor or/and an interactive view that visualizes problems with the mesh (self-intersecting triangles, holes, spikes, non-manifold edges, ...), this'd be so useful for debugging problems related to meshes." - noramanius
+
 # Notes
 
 ## Todo
